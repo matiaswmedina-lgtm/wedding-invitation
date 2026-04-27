@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matías & Yamila - Invitación de Casamiento Digital Interactiva">
+    <title>Matías & Yamila - Nos Casamos 💍</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================
+     PANTALLA 1 - ENTRADA (IMPACTO TOTAL)
+     ============================================ -->
+<section class="hero" id="hero">
+    <div class="hero-background">
+        <div class="bokeh bokeh-1"></div>
+        <div class="bokeh bokeh-2"></div>
+        <div class="bokeh bokeh-3"></div>
+        <div class="bokeh bokeh-4"></div>
+        <div class="bokeh bokeh-5"></div>
+    </div>
+    <div class="hero-content">
+        <h1 class="hero-text">De Él, por Él y para Él</h1>
+        <button class="btn-enter" onclick="scrollToSection('main')">Ingresar</button>
+    </div>
+</section>
+
+<!-- ============================================
+     SECCIÓN PRINCIPAL - PRESENTACIÓN
+     ============================================ -->
+<section class="main" id="main">
+    <div class="main-container">
+        <!-- Nombres -->
+        <div class="names-section">
+            <h2 class="name">Matías <span class="ampersand">&</span> Yamila</h2>
+            <div class="decorative-line"></div>
+        </div>
+
+        <!-- Detalles -->
+        <div class="details-grid">
+            <div class="detail-card">
+                <div class="detail-icon">📅</div>
+                <h3>Fecha</h3>
+                <p>29 de Septiembre de 2026</p>
+            </div>
+            <div class="detail-card">
+                <div class="detail-icon">⏰</div>
+                <h3>Ceremonia Civil</h3>
+                <p>19:30 hs</p>
+            </div>
+            <div class="detail-card">
+                <div class="detail-icon">⛪</div>
+                <h3>Ceremonia</h3>
+                <p>Luego del civil</p>
+            </div>
+            <div class="detail-card">
+                <div class="detail-icon">📍</div>
+                <h3>Ubicación</h3>
+                <p>Villa Pehuenia<br>Iglesia Cristiana de la Villa</p>
+            </div>
+            <div class="detail-card">
+                <div class="detail-icon">🎉</div>
+                <h3>Celebración</h3>
+                <p>CCRE - Villa Pehuenia</p>
+            </div>
+            <div class="detail-card">
+                <div class="detail-icon">👔</div>
+                <h3>Dress Code</h3>
+                <p>Formal Elegante</p>
+            </div>
+        </div>
+
+        <!-- Cita Bíblica -->
+        <div class="biblical-quote">
+            <p>"Y sobre todas estas cosas vestíos de amor, que es el vínculo perfecto."</p>
+            <span>Colosenses 3:14</span>
+        </div>
+
+        <!-- Botones de Acción -->
+        <div class="action-buttons">
+            <a href="https://www.google.com/maps/place/Villa+Pehuenia" target="_blank" class="btn btn-primary">
+                📍 Cómo Llegar
+            </a>
+            <a href="#confirmation" class="btn btn-secondary">
+                Confirmar Asistencia
+            </a>
+        </div>
+
+        <!-- Contador Regresivo -->
+        <div class="countdown-container">
+            <h3>Faltan</h3>
+            <div class="countdown">
+                <div class="countdown-item">
+                    <span id="days" class="countdown-value">000</span>
+                    <span class="countdown-label">Días</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours" class="countdown-value">00</span>
+                    <span class="countdown-label">Horas</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes" class="countdown-value">00</span>
+                    <span class="countdown-label">Minutos</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds" class="countdown-value">00</span>
+                    <span class="countdown-label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     SECCIÓN HISTORIA - STORYTELLING EMOCIONAL
+     ============================================ -->
+<section class="story" id="story">
+    <div class="story-container">
+        <h2 class="section-title">Nuestra Historia</h2>
+
+        <!-- Capítulo 1 -->
+        <div class="story-chapter left">
+            <div class="story-content">
+                <h3>Nos Conocimos</h3>
+                <p>En un encuentro que cambió nuestras vidas, dos almas se cruzaron en el camino del destino. Fue un momento especial, lleno de sonrisas y de esa conexión inexplicable que solo existe cuando alguien verdaderamente importante entra en tu vida.</p>
+            </div>
+            <div class="story-image">
+                <img src="https://i.imgur.com/uG8pcDn.jpeg" alt="Nos conocimos">
+            </div>
+        </div>
+
+        <!-- Capítulo 2 -->
+        <div class="story-chapter right">
+            <div class="story-image">
+                <img src="https://i.imgur.com/8RSDWHz.jpeg" alt="Nos enamoramos">
+            </div>
+            <div class="story-content">
+                <h3>Nos Enamoramos</h3>
+                <p>Y con el tiempo, lo que comenzó como un encuentro se transformó en un amor profundo y sincero. Cada día fue sumando momentos especiales, risas compartidas y sueños entrelazados. Descubrimos que estar juntos era simplemente... home.</p>
+            </div>
+        </div>
+
+        <!-- Capítulo 3 -->
+        <div class="story-chapter left">
+            <div class="story-content">
+                <h3>La Propuesta</h3>
+                <p>Llegó el momento más esperado. Una propuesta llena de emoción, lágrimas de felicidad y la respuesta que llevábamos en el corazón: "Sí, quiero". Fue el inicio del capítulo más hermoso de nuestras vidas juntos.</p>
+            </div>
+            <div class="story-image">
+                <img src="https://i.imgur.com/AdLbX8A.jpeg" alt="La propuesta">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     PROGRAMA DEL DÍA - TIMELINE
+     ============================================ -->
+<section class="timeline" id="timeline">
+    <div class="timeline-container">
+        <h2 class="section-title">Programa del Día</h2>
+        <div class="timeline-grid">
+            <div class="timeline-item" style="animation-delay: 0s">
+                <div class="timeline-icon">🚗</div>
+                <h4>Llegada</h4>
+                <p>18:30 hs</p>
+                <p class="timeline-detail">Villa Pehuenia</p>
+            </div>
+            <div class="timeline-item" style="animation-delay: 0.1s">
+                <div class="timeline-icon">💍</div>
+                <h4>Ceremonia Civil</h4>
+                <p>19:30 hs</p>
+                <p class="timeline-detail">Inicio de la magia</p>
+            </div>
+            <div class="timeline-item" style="animation-delay: 0.2s">
+                <div class="timeline-icon">⛪</div>
+                <h4>Ceremonia Religiosa</h4>
+                <p>20:30 hs aprox.</p>
+                <p class="timeline-detail">Iglesia Cristiana de la Villa</p>
+            </div>
+            <div class="timeline-item" style="animation-delay: 0.3s">
+                <div class="timeline-icon">🥂</div>
+                <h4>Brindis y Fotos</h4>
+                <p>21:30 hs aprox.</p>
+                <p class="timeline-detail">Momentos para recordar</p>
+            </div>
+            <div class="timeline-item" style="animation-delay: 0.4s">
+                <div class="timeline-icon">🍽️</div>
+                <h4>Cena y Baile</h4>
+                <p>22:00 hs aprox.</p>
+                <p class="timeline-detail">CCRE - Villa Pehuenia</p>
+            </div>
+            <div class="timeline-item" style="animation-delay: 0.5s">
+                <div class="timeline-icon">✨</div>
+                <h4>Fiesta</h4>
+                <p>hasta las 23:30 hs</p>
+                <p class="timeline-detail">¡A celebrar!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     GALERÍA - COLLAGE EDITORIAL
+     ============================================ -->
+<section class="gallery" id="gallery">
+    <div class="gallery-container">
+        <h2 class="section-title">Nuestros Momentos</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item gallery-item-1">
+                <img src="https://i.imgur.com/uG8pcDn.jpeg" alt="Momento 1">
+                <div class="gallery-overlay"></div>
+            </div>
+            <div class="gallery-item gallery-item-2">
+                <img src="https://i.imgur.com/8RSDWHz.jpeg" alt="Momento 2">
+                <div class="gallery-overlay"></div>
+            </div>
+            <div class="gallery-item gallery-item-3">
+                <img src="https://i.imgur.com/AdLbX8A.jpeg" alt="Momento 3">
+                <div class="gallery-overlay"></div>
+            </div>
+            <div class="gallery-item gallery-item-4">
+                <img src="https://i.imgur.com/3VABVJs.jpeg" alt="Momento 4">
+                <div class="gallery-overlay"></div>
+            </div>
+            <div class="gallery-item gallery-item-5">
+                <img src="https://i.imgur.com/MIP9eTL.jpeg" alt="Momento 5">
+                <div class="gallery-overlay"></div>
+            </div>
+            <div class="gallery-item gallery-item-6">
+                <img src="https://i.imgur.com/d03H7NX.jpeg" alt="Momento 6">
+                <div class="gallery-overlay"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     CONFIRMACIÓN - FORMULARIO
+     ============================================ -->
+<section class="confirmation" id="confirmation">
+    <div class="confirmation-container">
+        <h2 class="section-title">Confirma tu Asistencia</h2>
+        <form class="confirmation-form" id="confirmationForm">
+            <div class="form-group">
+                <label for="name">Nombre Completo *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Teléfono</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+            <div class="form-group">
+                <label for="guests">¿Cuántos acompañantes? *</label>
+                <select id="guests" name="guests" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="1">Solo yo</option>
+                    <option value="2">2 personas</option>
+                    <option value="3">3 personas</option>
+                    <option value="4">4 personas</option>
+                    <option value="5">5+ personas</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="dietary">Restricciones Dietarias</label>
+                <textarea id="dietary" name="dietary" placeholder="Cuéntanos si tienes alguna restricción (vegetariano, alergia, etc.)"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="message">Mensaje para los Novios</label>
+                <textarea id="message" name="message" placeholder="¡Comparte tu felicidad con nosotros!"></textarea>
+            </div>
+            <button type="submit" class="btn btn-submit">Enviar Confirmación</button>
+            <p class="form-note">* Campos obligatorios</p>
+        </form>
+    </div>
+</section>
+
+<!-- ============================================
+     CIERRE - EMOCIONAL
+     ============================================ -->
+<section class="closing" id="closing">
+    <div class="closing-background">
+        <div class="bokeh bokeh-1"></div>
+        <div class="bokeh bokeh-2"></div>
+        <div class="bokeh bokeh-3"></div>
+        <div class="bokeh bokeh-4"></div>
+    </div>
+    <div class="closing-content">
+        <div class="cross-symbol">✝️</div>
+        <h2>Gracias por ser parte de nuestra historia</h2>
+        <p>Con amor y bendiciones,<br><strong>Matías & Yamila</strong></p>
+    </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer class="footer">
+    <p>&copy; 2026 Matías & Yamila - Todos nuestros momentos juntos 💍</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
